@@ -1,3 +1,36 @@
 .cache
 build
 node_modules
+
+# Git
+.git
+.github
+
+# Environment and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+
+# Local Shopify development
+.shopify
+shopify.app.local.toml
+
+# Database backups
+prisma/*.sqlite*
+prisma/migrations_sqlite_backup
+
+# Local backups
+backups
+**/*.bak
+**/*.backup
+
+# Local editor configuration
+.cursor
+.gemini
+.mcp.json
+
+# Logs
+*.log

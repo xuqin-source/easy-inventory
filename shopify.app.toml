@@ -2,12 +2,11 @@
 
 client_id = "530b9265f587ad1e18f15293e1e189f6"
 name = "easy-inventory"
-application_url = "https://example.com"
+application_url = "https://easy-inventory.fly.dev"
 embedded = true
 
 [access_scopes]
-# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
-scopes = "read_products,read_inventory,write_inventory,read_locations"
+scopes = "read_products,write_products,read_inventory,write_inventory,read_locations,read_metaobjects,read_metaobject_definitions,read_files"
 
 
 
@@ -39,8 +38,8 @@ api_version = "2026-10"
   topics = [ "app/scopes_update" ]
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = ["https://easy-inventory.fly.dev/auth/callback"]
 
 [build]
 include_config_on_deploy = true
-automatically_update_urls_on_dev = true
+automatically_update_urls_on_dev = false

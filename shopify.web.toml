@@ -5,3 +5,5 @@ webhooks_path = "/webhooks/app/uninstalled"
 [commands]
 predev = "npx prisma generate"
 dev = "npx prisma migrate deploy && npm exec react-router dev"
+prestart = "npx prisma generate"
+start = "npx prisma migrate deploy && npm run start"
